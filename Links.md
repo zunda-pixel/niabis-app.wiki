@@ -1,0 +1,1 @@
+[Google Search Console](https://search.google.com/search-console?resource_id=sc-domain:niabis.com)
